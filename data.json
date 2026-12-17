@@ -239,7 +239,7 @@
       "1080P120Hz": false,
       "4K120Hz": false,
       "HDR10": true,
-      "杜比视界": false,
+      "杜比视界": true,
       "杜比全景声": true
     },
     {
