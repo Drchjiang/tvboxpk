@@ -1,6 +1,29 @@
 {
   "devices": [
     {
+      "name": "当贝Z1 Pro",
+      "config": "4+64",
+      "chip": "晶晨 A311D",
+      "total": 202951,
+      "process": "12nm",
+      "cpu": 67177,
+      "cores": "6核(4×A73@2.21G+2×A53@1.8G)",
+      "gpuScore": 38155,
+      "gpuName": "Mali-G52（2核）",
+      "mem": 53979,
+      "bandwidth": 9.2,
+      "sys": 43640,
+      "android": "9",
+      "eth": "千兆",
+      "wifi": "双频WiFi5",
+      "usb": "3.0",
+      "isTv": false,
+      "wifiSpeed": "867 Mbps",
+      "gpuClock": "800MHz",
+      "vpuClock": "666.7MHz",
+      "gpuSpec": "Mali-G52@0.8GHz（2核）"
+    },
+    {
       "name": "当贝H5 Pro二代",
       "config": "4+32",
       "chip": "全志 H626",
@@ -204,11 +227,21 @@
       "isTv": true,
       "wifiSpeed": "286 Mbps",
       "gpuClock": "800MHz",
-      "vpuClock": "—",
+      "vpuClock": "666.7MHz",
       "gpuSpec": "Mali-G57@0.8GHz（1核）"
     }
   ],
   "avData": [
+    {
+      "name": "当贝Z1 Pro",
+      "needPassthrough": true,
+      "4K60Hz": true,
+      "1080P120Hz": false,
+      "4K120Hz": false,
+      "HDR10": true,
+      "杜比视界": false,
+      "杜比全景声": true
+    },
     {
       "name": "当贝H5 Pro二代",
       "needPassthrough": true,
@@ -301,6 +334,14 @@
     }
   ],
   "codecData": [
+    {
+      "name": "当贝Z1 Pro",
+      "chip": "晶晨 A311D",
+      "h264": "✔ 4K30",
+      "h265": "✔ 4K60",
+      "av1": "×",
+      "hdr": "10-bit"
+    },
     {
       "name": "当贝H5 Pro二代",
       "chip": "全志 H626",
